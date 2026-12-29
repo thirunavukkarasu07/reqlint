@@ -1,0 +1,27 @@
+Library Management System - Software Requirements Specification
+
+1. Introduction
+1.1 Purpose
+This document describes the requirements for the Library Management System (LMS).
+
+3. Functional Requirements
+3.1 The system shall allow librarians to add, edit and delete book records.
+3.2 Members should be able to search the catalogue quickly.
+3.3 The system shall send an email reminder 2 days before a loan is due.
+3.4 Fines will be calculated and the member is notified.
+3.5 The system shall load the catalogue page within 2 seconds for 95% of requests.
+3.6 The user interface must be user-friendly and intuitive.
+3.7 The system shall support various payment methods, etc.
+3.8 It shall be fast.
+3.9 The system shall always be available.
+3.10 Reports shall be generated as appropriate.
+3.11 The system shall allow a member to borrow up to 5 books at a time.
+3.12 The system should handle a large number of users.
+3.13 Passwords shall be stored using bcrypt with a cost factor of at least 10.
+3.14 The librarian can reserve books and the system will print a receipt and update the inventory.
+3.15 The system shall respond within TBD seconds.
+3.16 Data must be backed up if possible.
+3.17 The system shall be easy to maintain and flexible.
+3.18 Members shall log in with a username and a password.
+3.19 The system shall never lose data.
+3.20 The overdue list is updated every night at 02:00.

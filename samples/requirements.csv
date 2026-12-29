@@ -1,0 +1,103 @@
+id,text,expected,split
+S001,The search function shall return results within 3 seconds for 95% of queries.,,dev
+S002,The system shall support various payment methods.,vague_term,dev
+S003,The mobile application shall run on Android 12 and later.,,test
+S004,"The system shall allow registered customers to browse the product catalogue, filter products by category, price range, brand and rating, add selected products to a shopping basket, apply discount codes, choose a delivery address, select a payment method, and receive an order confirmation by email.",over_long;compound,dev
+S005,The checkout shall be improved.,comparative_no_baseline;passive_no_actor,dev
+S006,The system shall never fail.,absolute_claim,test
+S007,The system shall save the file and shall email the manager.,compound,dev
+S008,"When the user clicks Delete, the system shall ask for confirmation before removing the record.",,dev
+S009,"When a user submits a valid login form, the system shall display the dashboard within 2 seconds.",,test
+S010,The API shall return HTTP status 404 when the requested resource does not exist.,,dev
+S011,The system may send notifications to the user.,weak_modal,dev
+S012,The system shall back up the database every 24 hours.,,dev
+S013,The system shall log every failed login attempt with a timestamp and the user ID.,,test
+S014,The new version shall be faster.,comparative_no_baseline,dev
+S015,The system shall be able to cope with high load.,vague_term;no_measurable_value,dev
+S016,The system shall handle errors appropriately.,vague_term,test
+S017,The system should respond quickly to user requests.,weak_modal;vague_term,dev
+S018,The system shall provide backups if feasible.,escape_clause,dev
+S019,The application shall be easy to use and efficient.,vague_term,test
+S020,The data shall be encrypted.,passive_no_actor,dev
+S021,The system shall allow a user to reset a password using a link that expires after 30 minutes.,,dev
+S022,The system shall use the best available encryption.,vague_term,dev
+S023,The system shall support [number] users.,placeholder,test
+S024,The software shall be portable.,vague_term,dev
+S025,The database should be replicated.,weak_modal;passive_no_actor,dev
+S026,"If possible, the system shall support offline mode.",escape_clause,test
+S027,The system should be flexible and scalable.,weak_modal;vague_term,dev
+S028,The server shall be available 99.5% of the time each month.,,dev
+S029,The system shall validate the input and display an error message and log the event.,compound,test
+S030,The system shall be available 24/7 without fail.,absolute_claim,dev
+S031,The system shall lock a user account for 15 minutes after 5 consecutive failed login attempts.,,dev
+S032,The system shall provide fast and secure access.,vague_term,dev
+S033,The application shall provide adequate storage.,vague_term;no_measurable_value,test
+S034,The report generator shall produce a PDF file of at most 10 MB.,,dev
+S035,The administrator shall be able to export the audit log as a CSV file.,,dev
+S036,The system shall load pages quickly and reliably.,vague_term,test
+S037,The user interface should be intuitive.,weak_modal;vague_term,dev
+S038,The system shall respond within TBD seconds.,placeholder,dev
+S039,The module shall read the configuration file and the user profile and it shall validate them.,ambiguous_pronoun;compound,test
+S040,The system shall retain invoices for 7 years.,,dev
+S041,"Users should be able to upload photos, videos, documents and so on.",weak_modal;open_ended,dev
+S042,The system shall handle a large number of users.,vague_term,dev
+S043,The response time shall be short.,no_measurable_value;vague_term,test
+S044,"While the battery level is below 10%, the device shall display a low battery warning.",,dev
+S045,The system shall support at least 500 concurrent users with a 95th percentile response time under 1 second.,,dev
+S046,The system shall display error messages in the language selected by the user.,,test
+S047,Reports shall be generated every month.,passive_no_actor,dev
+S048,The system shall be maintainable.,vague_term,dev
+S049,The system shall encrypt data where possible.,escape_clause,test
+S050,"The system shall support PDF, Word, Excel, etc.",open_ended,dev
+S051,The system shall store uploaded files up to 20 MB each.,,dev
+S052,The software shall work correctly at all times.,absolute_claim,dev
+S053,The system shall send a confirmation email to the customer within 60 seconds of order placement.,,test
+S054,"If the database connection is lost, the system shall retry the connection every 5 seconds for up to 1 minute.",,dev
+S055,Performance shall be acceptable.,no_measurable_value;vague_term,dev
+S056,The system shall be secure.,vague_term,test
+S057,"Where two-factor authentication is enabled, the system shall request a six-digit code at login.",,dev
+S058,The system shall be user-friendly.,vague_term,dev
+F001,The application shall export a monthly report as a PDF file.,,fresh
+F002,The dashboard should refresh automatically.,weak_modal,fresh
+F003,Search results shall be displayed in a clean and modern layout.,vague_term,fresh
+F004,The system shall support a high volume of concurrent sessions.,vague_term,fresh
+F005,Uploaded images shall be resized to a width of 800 pixels.,passive_no_actor,fresh
+F006,The API shall return an error code 404 when a resource does not exist.,,fresh
+F007,The system shall be secure.,vague_term,fresh
+F008,The checkout page shall load within 3 seconds on a 4G connection.,,fresh
+F009,Users may be able to reset their password.,weak_modal,fresh
+F010,"The system shall support English, Hindi, etc.",open_ended,fresh
+F011,The system shall never crash.,absolute_claim,fresh
+F012,The system shall notify the user and write an entry to the audit log and lock the account.,compound,fresh
+F013,The system shall lock an account after 5 failed login attempts.,,fresh
+F014,Response times shall be better than before.,comparative_no_baseline;passive_no_actor,fresh
+F015,The database shall be backed up every 24 hours.,passive_no_actor,fresh
+F016,The system shall use a [number]-digit verification code.,placeholder,fresh
+F017,The system shall support at least 1000 concurrent users with a response time under 2 seconds.,,fresh
+F018,The software should be portable.,weak_modal;vague_term,fresh
+F019,Data shall be encrypted if feasible.,passive_no_actor;escape_clause,fresh
+F020,The system shall provide adequate logging.,vague_term,fresh
+F021,The mobile app shall work on iOS 16 and later.,,fresh
+F022,"The system shall allow the admin to create users, assign roles, and delete accounts.",compound,fresh
+F023,The system shall be 100% accurate.,absolute_claim,fresh
+F024,The system shall be easy to learn.,vague_term,fresh
+F025,The system shall display the current balance after each transaction.,,fresh
+F026,"The service shall be available 99.9% of the time, measured monthly.",,fresh
+F027,The user interface should be responsive and flexible.,weak_modal;vague_term,fresh
+F028,It shall store them in the cloud.,ambiguous_pronoun,fresh
+F029,The system shall complete the search in TBD seconds.,placeholder,fresh
+F030,Emails shall be sent as soon as possible.,passive_no_actor;vague_term,fresh
+F031,The system shall encrypt passwords with bcrypt before saving them to the database.,,fresh
+F032,The system shall handle peak load without significant degradation.,vague_term,fresh
+F033,The report generator shall support multiple file formats.,vague_term,fresh
+F034,The system shall support most browsers.,vague_term,fresh
+F035,Pages shall render in under 1 second at the 90th percentile.,passive_no_actor,fresh
+F036,The system must not allow any unauthorised access under all circumstances.,absolute_claim,fresh
+F037,The login form shall be user friendly.,vague_term,fresh
+F038,The administrator shall be able to disable a user account.,,fresh
+F039,The system will provide sufficient storage for all records.,vague_term,fresh
+F040,The system shall send a confirmation email within 1 minute of registration.,,fresh
+F041,The system shall respond quickly to user input.,vague_term,fresh
+F042,Backups shall be restored as required.,passive_no_actor;escape_clause,fresh
+F043,"The system shall support 10,000 products and be extensible.",compound;vague_term,fresh
+F044,The system shall record the date and time of each login.,,fresh

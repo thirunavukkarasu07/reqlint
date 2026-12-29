@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+spacy
+python-docx
+pdfplumber
+reportlab
+python-multipart
+pytest
+httpx
